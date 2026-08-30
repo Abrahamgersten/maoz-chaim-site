@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%2317263F'/><circle cx='32' cy='16' r='5' fill='%23E3B65B'/><path d='M32 16 L27 24 L37 24 Z' fill='%23E3B65B'/><path d='M32 28 L10 35 L10 52 L32 46 Z' fill='%23E3B65B'/><path d='M32 28 L54 35 L54 52 L32 46 Z' fill='%23F1E8D2'/></svg>">
 <title>תלמוד תורה מעוז חיים</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Suez+One&family=Rubik:wght@400;500;600;700&display=swap">
 <style>
   /* ===== Design tokens ===== */
   :root{
@@ -131,7 +133,7 @@
     padding:.9rem 1.75rem; border-radius:var(--radius-pill);
     font-weight:700; font-size:1rem; text-decoration:none; border:2px solid transparent;
     cursor:pointer; transition:transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease;
-    white-space:nowrap;
+    max-width:100%; text-align:center; text-wrap:balance;
   }
   .btn:hover{transform:translateY(-2px);}
   .btn-primary{background:var(--pomegranate); color:#fff; box-shadow:var(--shadow-sm);}
